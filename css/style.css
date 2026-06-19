@@ -1,0 +1,139 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  /*fuentes:;
+    bg - color -etc
+    */
+}
+/*div:block = > 100% w*/
+header {
+  position: stickyasd;
+  top: 0;
+  z-index: 10;
+  background-color: white;
+  border: solid 1px;
+  width: 100%; /*ancho*/
+  /*view height = vh*/
+  /*todo el alto de la pantalla = 100vh*/
+  height: 10vh; /*altura*/
+  display: flex;
+}
+.container-content {
+  padding: 0 20px;
+  width: 100%; /*se pude cambiar si es que no queremos que el contenido este a los extremos*/
+  display: flex;
+  /*flex-wrap: wrap;*/
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar {
+  height: 100%;
+  display: flex;
+}
+.navbar ul {
+  height: 100%;
+  display: flex;
+  gap: 10px;
+  list-style: none; /*quitamos la viñeta*/
+}
+.navbar ul li {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  /*background-color: aqua;*/
+}
+.navbar ul li a {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  /*background-color: aqua;*/
+  padding: 0 10px;
+  text-decoration: none;
+  transition: all 300ms ease;
+}
+.navbar ul li a:hover {
+  background-color: black;
+  color: white;
+  font-weight: bold;
+}
+.btnMenu {
+  height: 100%;
+  display: flex;
+  /*padding*/
+}
+.btnMenu img {
+  width: 32px;
+  height: 32px;
+}
+.btnMenu button {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+/*MAIN*/
+section {
+  height: 100vh;
+  border: solid;
+  /*background-color: aqua;*/
+}
+.hero-section {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /*background-image: url(../img/img-fondo.png);*/
+  background-repeat: no-repeat; /*evita la repeticion de la img*/
+  background-size: cover; /*cover adapta la img respecto al tamaño del contenedor sin estirar o deformar la img*/
+}
+.hero-section>img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+.text-section {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: absolute;
+    color: white;
+    padding: 15px;
+}
+.text-section img{
+    object-fit: contain;
+    background-color: rgb(255, 255, 255);
+    width: 64px;
+    height: 64px;
+    padding: 15px;
+    border-radius: 50%;
+}
+.text-section h1{
+    /*1 em = 16px*/
+    font-size: 3.5em;
+}
+.text-section p{
+    font-size: 1.2em;
+}
+/*a => display:inline; => no permite crear en el eje x = top y bottom*/
+.text-section a{
+    display: flex;
+    width: fit-content;
+    color: white;
+    background-color: black;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+/*media query*/
+@media screen and (max-width:570px) {
+  .navbar{
+    display: none;
+  }
+}
